@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f0f4f8;
+            transition: background-color 0.3s ease;
+            padding: 2rem;
+            text-align: center;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        h1 {
+            color: #2d3748;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+        p {
+            color: #4a5568;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+        .btn {
+            padding: 0.8rem 2rem;
+            font-size: 1rem;
+            border: none;
+            background-color: #4299e1;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .btn:hover {
+            background-color: #3182ce;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>👋 欢迎来到我的主页</h1>
+        <p>
+            这里是用 HTML 制作的简易个人主页，<br>
+            点击下方按钮，还能随机切换背景颜色哦~
+        </p>
+        <button class="btn" id="colorBtn">换个背景色</button>
+    </div>
+
+    <script>
+        const colorBtn = document.getElementById('colorBtn');
+        const colorList = [
+            '#fef2f2', '#f0fdf4', '#eff6ff', '#fdf4ff', '#fffbeb', '#f0f9ff'
+        ];
+
+        colorBtn.addEventListener('click', () => {
+            const randomIndex = Math.floor(Math.random() * colorList.length);
+            document.body.style.backgroundColor = colorList[randomIndex];
+        });
+    </script>
+</body>
+</html>
+null
